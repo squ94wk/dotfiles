@@ -39,9 +39,9 @@
     undo-commit = reset --soft HEAD~
 
     # Rebase
-    rb = rebase --autostash
+    rb = rebase --autostash --autosquash
     rbm = "!git rebase --autostash $(git config init.defaultBranch)"
-    ri = rebase --interactive --autostash
+    ri = rebase --interactive --autostash --autosquash
     # Rebase interactively from $1 number of commits back
     ra = rebase --abort
     rc = rebase --continue
